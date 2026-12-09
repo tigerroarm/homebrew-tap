@@ -1,25 +1,25 @@
 class Ttybeam < Formula
-  desc "Share the terminal, not the screen"
+  desc "Remote terminal workspace in the browser"
   homepage "https://ttybeam.pages.dev"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/tigerroarm/ttybeam/releases/download/v0.1.0/ttybeam_0.1.0_darwin_arm64.tar.gz"
-      sha256 "7097077f7cc5ae20e45f993e6df3276056ebf47edd7b087cf29688c736475ffa"
+      url "https://github.com/tigerroarm/ttybeam/releases/download/v0.2.0/ttybeam_0.2.0_darwin_arm64.tar.gz"
+      sha256 "f689152cbada529996339e7416f2b5d7911be467a0cd0efe13d60b2a3e196b45"
     else
-      url "https://github.com/tigerroarm/ttybeam/releases/download/v0.1.0/ttybeam_0.1.0_darwin_amd64.tar.gz"
-      sha256 "bd553c16150b62eedd8b28e769e1cb75e03bb4d9e738107a8c9242c96624ab68"
+      url "https://github.com/tigerroarm/ttybeam/releases/download/v0.2.0/ttybeam_0.2.0_darwin_amd64.tar.gz"
+      sha256 "286ea8def84b07faa1493f2d9b13bf8ac727bf89de4261d9270060a08a7426e7"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/tigerroarm/ttybeam/releases/download/v0.1.0/ttybeam_0.1.0_linux_arm64.tar.gz"
-      sha256 "05a0b173e6fe0fa08439f9a9ff3b33b9ca938d58523ffc622a2d67697d14be4a"
+      url "https://github.com/tigerroarm/ttybeam/releases/download/v0.2.0/ttybeam_0.2.0_linux_arm64.tar.gz"
+      sha256 "a9f14e264778a6202c5de7365b30221b178eaed08334a8535f4b4430456ea100"
     else
-      url "https://github.com/tigerroarm/ttybeam/releases/download/v0.1.0/ttybeam_0.1.0_linux_amd64.tar.gz"
-      sha256 "6203c7ab7462c7b840cb589ab77bc26a62fb099edeaa5ddbd279579de10d7583"
+      url "https://github.com/tigerroarm/ttybeam/releases/download/v0.2.0/ttybeam_0.2.0_linux_amd64.tar.gz"
+      sha256 "905d3efec1755e31440c32b8b851868abb882969787984ec3912c5f1c839b1d8"
     end
   end
 
@@ -28,6 +28,6 @@ class Ttybeam < Formula
   end
 
   test do
-    assert_match "TTYBeam 0.1.0", shell_output("#{bin}/ttybeam --version")
+    assert_match "TTYBeam 0.2.0", shell_output("#{bin}/ttybeam --version")
   end
 end
