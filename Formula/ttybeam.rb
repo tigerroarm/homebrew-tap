@@ -3,6 +3,12 @@ class Ttybeam < Formula
   homepage "https://ttybeam.pages.dev"
   license "Apache-2.0"
 
+  bottle do
+    root_url "https://github.com/tigerroarm/ttybeam/releases/download/v0.2.0"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, arm64_tahoe: "624d9371951520517e8ad449a50f52207ded2155243dac082552bb549a79c0a0"
+  end
+
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/tigerroarm/ttybeam/releases/download/v0.2.0/ttybeam_0.2.0_darwin_arm64.tar.gz"
