@@ -4,28 +4,28 @@ class Ttybeam < Formula
   license "Apache-2.0"
 
   bottle do
-    root_url "https://github.com/tigerroarm/ttybeam/releases/download/v0.3.0"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe: "0fc086dc4344d5c92717f5e1276f4628352cfd335c6adf16d98141e96137dca0"
-    sha256 cellar: :any_skip_relocation, tahoe:       "9cbe8070c7b62613c1efebf7855a6f85c72c65cfdc1fc6893d70112d5f1b881e"
+    root_url "https://github.com/tigerroarm/ttybeam/releases/download/v0.3.1"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe: "007b936797779a71b3feefa749de01ebf573fd681ae1e97ddf7ac110966335c4"
+    sha256 cellar: :any_skip_relocation, tahoe:       "38864b5b4bd36e1818a6c7071ec50cdcabf28a044b9e39ee7619b0505460f89e"
   end
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/tigerroarm/ttybeam/releases/download/v0.3.0/ttybeam_0.3.0_darwin_arm64.tar.gz"
-      sha256 "77fd63cd1e41ef16ee4f82856b98a397668609d7668047776ac9c6fa9dd9ab17"
+      url "https://github.com/tigerroarm/ttybeam/releases/download/v0.3.1/ttybeam_0.3.1_darwin_arm64.tar.gz"
+      sha256 "e92e10d75875de0648837bd1ef13f549a075fc61d271802c6f79c02a78286ded"
     else
-      url "https://github.com/tigerroarm/ttybeam/releases/download/v0.3.0/ttybeam_0.3.0_darwin_amd64.tar.gz"
-      sha256 "da61379b16657b8587709653a79387fcfdf60dbc5d063a0ce2b0eb88c2e41f6a"
+      url "https://github.com/tigerroarm/ttybeam/releases/download/v0.3.1/ttybeam_0.3.1_darwin_amd64.tar.gz"
+      sha256 "deca6db0d32e1f3f9740bfff91112c62525845876bc265bfe513576ec739d2ff"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/tigerroarm/ttybeam/releases/download/v0.3.0/ttybeam_0.3.0_linux_arm64.tar.gz"
-      sha256 "aacd18e8969a04fd32687d77e6d924010ba6eac08cdf183f644c85876b187d1c"
+      url "https://github.com/tigerroarm/ttybeam/releases/download/v0.3.1/ttybeam_0.3.1_linux_arm64.tar.gz"
+      sha256 "7ab20ccb856ca40d98a9d61262df022f6ed95e3828a523a0956445681939d074"
     else
-      url "https://github.com/tigerroarm/ttybeam/releases/download/v0.3.0/ttybeam_0.3.0_linux_amd64.tar.gz"
-      sha256 "e5f2b3876aa59029be1af379f458a35ea543009d32e1de6f2028b6b6f4e09f08"
+      url "https://github.com/tigerroarm/ttybeam/releases/download/v0.3.1/ttybeam_0.3.1_linux_amd64.tar.gz"
+      sha256 "413e5a4eb1269a3ba73b5f8a752e4eda82b1b30bd786aa3ab4584d91a0c939be"
     end
   end
 
@@ -34,6 +34,6 @@ class Ttybeam < Formula
   end
 
   test do
-    assert_match "TTYBeam 0.3.0", shell_output("#{bin}/ttybeam --version")
+    assert_match "TTYBeam 0.3.1", shell_output("#{bin}/ttybeam --version")
   end
 end
